@@ -675,7 +675,8 @@ async fn review(
     match review.action {
         ReviewAction::Approve | ReviewAction::UnbanAndApprove => {
             if let ReviewAction::UnbanAndApprove = review.action {
-                bot.unban_chat_member(review.chat_id, review.user_id)
+                bot.unban_chat_member(ChatId(config.primary_chat_id), review.user_id)
+                    .only_if_banned(true)
                     .await?;
             }
 
