@@ -1,3 +1,10 @@
+## [1.14.2](https://github.com/DASPRiD/telegram-bouncer-bot/compare/v1.14.1...v1.14.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* unban in the primary chat, not the applicant's DM ([79d3792](https://github.com/DASPRiD/telegram-bouncer-bot/commit/79d3792e29e8b41a6feaaff03fa1d16694f8d4ff))
+
 ## [1.14.1](https://github.com/DASPRiD/telegram-bouncer-bot/compare/v1.14.0...v1.14.1) (2026-10-21)
 
 
